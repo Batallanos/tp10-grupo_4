@@ -1,5 +1,5 @@
 # Día 1
-## Se creo
+## Se creó
 - El repositorio del TP-Final con la plantilla de Yolo ya echa del TP8 de Software de Batallanos Facundo
 - El trello junto con las actividades a organizar.
 
@@ -10,3 +10,8 @@
 ## Se inicio
 - Comienzo del Readme
 - Instrucción de instalación de YoLo
+
+# Día 3
+## Se añadio
+- Instrucción de cómo instalar YoLo
+- Información de cómo usar YoLo
