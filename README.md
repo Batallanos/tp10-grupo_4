@@ -27,6 +27,7 @@ Para poder ejecutar la app en un servidor local debemos instalar mediante las ex
 ## Cómo se usa
 
 Abrí la carpeta en VS Code, clic derecho sobre `index.html` → **Open with Live Server**.
+Dentro de la aplicación web veremos 5 botones descriptivos los cuales son para controlar a YoLo junto a una camara
 
 ## Captura
 ![La app funcionando](img/captura.png)
