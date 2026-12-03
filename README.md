@@ -9,7 +9,7 @@ YoLo es una app web básica la cual controla a un robot con el nombre de YoLo de
 - 
 
 ## Esquema de red
-![Esquema de red](img/esquema-red.png)
+![Esquema de red](Router.png)
 
 ## Instalación
 Para instalar esta aplicación web es necesario tener un editor extensible de código, de recomendación **VS Code**; Se puede descargar de manera gratuita por internet.
