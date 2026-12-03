@@ -5,7 +5,7 @@
 
 # Día 2
 ## Se añadio
-- La descripción de YoLo junto y que hace.
+- La descripción de YoLo junto y que hace en readme.
 
 ## Se inicio
 - Comienzo del Readme
@@ -13,5 +13,9 @@
 
 # Día 3
 ## Se añadio
-- Instrucción de cómo instalar YoLo
-- Información de cómo usar YoLo
+- Instrucción de cómo instalar YoLo en readme
+- Información de cómo usar YoLo en readme
+
+# Día 4
+## Se añadio
+- Imagen.png del router en readme
